@@ -25,5 +25,3 @@ I will **continuously update** this repo with new projects. Stay tuned!
 ### ⚡ **Let's Connect!**
 If you have any suggestions, questions, or collaborations, feel free to reach out!  
 
----
-Would you like me to tweak this for a more **personal touch**? 😊
